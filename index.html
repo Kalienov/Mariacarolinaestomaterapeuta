@@ -11,7 +11,7 @@
     <meta name="referrer" content="strict-origin-when-cross-origin">
 
     <title>Maria Carolina | Estomaterapeuta em Franca-SP</title>
-    <meta name="description" content="Maria Carolina, estomaterapeuta em Franca-SP (Coren-SP 283678): incontinência urinária, colostomias, tratamento de feridas complexas, laserterapia e ozonioterapia.">
+    <meta name="description" content="Maria Carolina, estomaterapeuta em Franca-SP (Coren-SP 283678), criadora do app gratuito Nina Foot Care: pé diabético, colostomias, tratamento de feridas complexas, laserterapia e ozonioterapia.">
     <meta name="theme-color" content="#e1306c">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,12 +24,58 @@
         <!-- Apresentação -->
         <header class="hero">
             <h1 class="sr-only">Maria Carolina – Estomaterapeuta</h1>
-            <img class="hero__logo" src="./Imagens/Logos/WhatsAppImage2021-04-25at18.20.53.jpg" alt="Logotipo Maria Carolina Estomaterapeuta">
+            <div class="hero__marca">
+                <img class="hero__logo" src="./Midia/Logos/logo-maria-carolina.svg" alt="Maria Carolina – Estomaterapeuta" width="560" height="156">
+            </div>
             <p class="hero__coren">Coren-SP 283678</p>
-            <img class="hero__foto" src="./Imagens/Fotos/3.png" alt="Foto de Maria Carolina">
+            <img class="hero__foto" src="./Midia/Fotos/3.png" alt="Foto de Maria Carolina">
         </header>
 
-        <!-- Contato + aplicativo -->
+        <!-- Aplicativo Nina Foot Care (destaque) -->
+        <section class="card app-destaque" aria-labelledby="titulo-app">
+            <h2 id="titulo-app" class="app-destaque__titulo">
+                Criadora do aplicativo <span>Nina Foot Care</span>
+            </h2>
+            <ul class="app-destaque__lista">
+                <li>Avaliação do pé diabético</li>
+                <li>100% gratuito</li>
+                <li>Funciona offline</li>
+                <li>Interface intuitiva com guias e vídeos</li>
+                <li>Permite exportar relatórios</li>
+                <li>Calculadoras ITB/SINBAD/WIfI/IDSA</li>
+                <li>Atualizado com as diretrizes da IWGDF</li>
+                <li>Disponível em 5 idiomas</li>
+            </ul>
+
+            <!-- Vídeo demonstrativo (formato vertical de celular) -->
+            <div class="app-destaque__video">
+                <video controls playsinline preload="metadata">
+                    <source src="./Midia/Videos/VideodemonstrativoPT.mp4#t=0.1" type="video/mp4">
+                    Seu navegador não reproduz vídeos.
+                    <a href="./Midia/Videos/VideodemonstrativoPT.mp4">Clique aqui para assistir.</a>
+                </video>
+            </div>
+
+            <p class="app-destaque__chamada">Baixe agora</p>
+            <div class="lojas">
+                <a class="loja"
+                   href="https://apps.apple.com/br/app/nina-foot-care/id6757705256"
+                   target="_blank" rel="noopener noreferrer">
+                    <img class="loja__selo loja__selo--apple"
+                         src="./Midia/Logos/Appstore.png"
+                         alt="Baixar o Nina Foot Care na App Store">
+                </a>
+                <a class="loja"
+                   href="https://play.google.com/store/apps/details?id=com.meuapp2"
+                   target="_blank" rel="noopener noreferrer">
+                    <img class="loja__selo loja__selo--google"
+                         src="./Midia/Logos/Playstore.png"
+                         alt="Baixar o Nina Foot Care no Google Play">
+                </a>
+            </div>
+        </section>
+
+        <!-- Contato -->
         <section class="card contato" aria-labelledby="titulo-contato">
             <h2 id="titulo-contato" class="titulo-secao">Agende seu atendimento</h2>
 
@@ -37,13 +83,13 @@
                 <a class="btn btn--whats"
                    href="https://wa.me/5517997177395?text=Ol%C3%A1%2C%20tenho%20interesse%20em%20agendar%20uma%20consulta"
                    target="_blank" rel="noopener noreferrer">
-                    <img src="./Imagens/Logos/whatsapp.svg" alt="" width="26" height="26">
+                    <img src="./Midia/Logos/whatsapp.svg" alt="" width="26" height="26">
                     <span>Agende uma consulta</span>
                 </a>
                 <a class="btn btn--insta"
                    href="https://www.instagram.com/mariacarolinaestomaterapeuta/"
                    target="_blank" rel="noopener noreferrer">
-                    <img src="./Imagens/Logos/instagram-seeklogo.com.svg" alt="" width="26" height="26">
+                    <img src="./Midia/Logos/instagram-seeklogo.com.svg" alt="" width="26" height="26">
                     <span>Me siga no Instagram</span>
                 </a>
             </div>
@@ -51,52 +97,30 @@
             <p class="tel">
                 <a href="tel:+5517997177395">(17) 99717-7395</a> · Franca-SP
             </p>
-
-            <div class="app">
-                <p class="app__titulo">Baixe o aplicativo <strong>Nina Foot Care</strong></p>
-                <p class="app__sub">Criado por Maria Carolina · disponível para Android e iOS</p>
-
-                <div class="lojas">
-                    <a class="loja"
-                       href="https://apps.apple.com/br/app/nina-foot-care/id6757705256"
-                       target="_blank" rel="noopener noreferrer">
-                        <img class="loja__selo loja__selo--apple"
-                             src="./Imagens/Logos/Appstore.png"
-                             alt="Baixar na App Store">
-                    </a>
-                    <a class="loja"
-                       href="https://play.google.com/store/apps/details?id=com.meuapp2"
-                       target="_blank" rel="noopener noreferrer">
-                        <img class="loja__selo loja__selo--google"
-                             src="./Imagens/Logos/Playstore.png"
-                             alt="Disponível no Google Play">
-                    </a>
-                </div>
-            </div>
         </section>
 
-        <!-- Serviços -->
+        <!-- Especialidades -->
         <section class="servicos" aria-labelledby="titulo-servicos">
-            <h2 id="titulo-servicos" class="titulo-secao">Atendimentos</h2>
+            <h2 id="titulo-servicos" class="titulo-secao">Especialidades</h2>
             <ul class="servicos__grade">
                 <li class="servico">
-                    <img src="./Imagens/Servicos/Incontinenciaurinaria.png" alt="">
-                    <h3>Incontinência urinária</h3>
+                    <img src="./Midia/Servicos/pediabetico.jpg" alt="">
+                    <h3>Pé diabético</h3>
                 </li>
                 <li class="servico">
-                    <img src="./Imagens/Servicos/Colostomia.png" alt="">
+                    <img src="./Midia/Servicos/Colostomia.png" alt="">
                     <h3>Colostomias</h3>
                 </li>
                 <li class="servico">
-                    <img src="./Imagens/Servicos/ferida.png" alt="">
+                    <img src="./Midia/Servicos/ferida.png" alt="">
                     <h3>Tratamento de feridas complexas</h3>
                 </li>
                 <li class="servico">
-                    <img src="./Imagens/Servicos/Laser.png" alt="">
+                    <img src="./Midia/Servicos/Laser.png" alt="">
                     <h3>Laserterapia</h3>
                 </li>
                 <li class="servico">
-                    <img src="./Imagens/Servicos/ozonio.png" alt="">
+                    <img src="./Midia/Servicos/ozonio.png" alt="">
                     <h3>Ozonioterapia</h3>
                 </li>
             </ul>
@@ -106,9 +130,9 @@
         <section class="depoimentos" aria-labelledby="titulo-depoimentos">
             <h2 id="titulo-depoimentos" class="titulo-secao">Depoimentos</h2>
             <div class="depoimentos__grade">
-                <img src="./Imagens/Clientes/Carine.png" alt="Depoimento da cliente Carine" loading="lazy">
-                <img src="./Imagens/Clientes/Carol.png" alt="Depoimento da cliente Carol" loading="lazy">
-                <img src="./Imagens/Clientes/Viviane.png" alt="Depoimento da cliente Viviane" loading="lazy">
+                <img src="./Midia/Clientes/Carine.png" alt="Depoimento da cliente Carine" loading="lazy">
+                <img src="./Midia/Clientes/Carol.png" alt="Depoimento da cliente Carol" loading="lazy">
+                <img src="./Midia/Clientes/Viviane.png" alt="Depoimento da cliente Viviane" loading="lazy">
             </div>
         </section>
     </main>

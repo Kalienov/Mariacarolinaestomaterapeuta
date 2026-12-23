@@ -120,10 +120,18 @@ main {
     text-align: center;
 }
 
-.hero__logo {
-    width: min(100%, 360px);
-    border-radius: 14px;
+.hero__marca {
+    width: min(100%, 420px);
+    padding: clamp(0.9rem, 3vw, 1.25rem) clamp(1.25rem, 4vw, 2rem);
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid var(--borda-card);
+    border-radius: var(--raio);
     box-shadow: var(--sombra);
+}
+
+.hero__logo {
+    width: 100%;
+    height: auto;
 }
 
 .hero__coren {
@@ -136,10 +144,12 @@ main {
     box-shadow: var(--sombra-leve);
 }
 
+/* Moldura oval: a foto mantém a proporção original
+   (não é cortada em cima nem embaixo) e só os cantos
+   ficam de fora da oval. */
 .hero__foto {
-    width: clamp(150px, 42vw, 230px);
-    aspect-ratio: 1;
-    object-fit: cover;
+    width: clamp(180px, 50vw, 260px);
+    height: auto;
     border-radius: 50%;
     border: 5px solid #fff;
     box-shadow: var(--sombra);
@@ -213,27 +223,88 @@ main {
     text-decoration: underline;
 }
 
-/* ---------- Bloco do aplicativo ---------- */
-.app {
-    margin-top: clamp(1.25rem, 4vw, 1.75rem);
-    padding-top: clamp(1.25rem, 4vw, 1.75rem);
-    border-top: 1px dashed rgba(163, 22, 74, 0.3);
+/* ---------- Destaque do aplicativo ---------- */
+.app-destaque {
+    position: relative;
     text-align: center;
+    background:
+        linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 244, 248, 0.9)) padding-box,
+        linear-gradient(135deg, var(--rosa), var(--magenta), #8a4fbf) border-box;
+    border: 3px solid transparent;
 }
 
-.app__titulo {
-    font-size: clamp(1.05rem, 1rem + 0.5vw, 1.25rem);
-    font-weight: 600;
+.app-destaque__titulo {
+    margin-bottom: clamp(1rem, 3vw, 1.5rem);
+    font-family: var(--fonte-titulo);
+    font-size: clamp(1.25rem, 0.95rem + 1.6vw, 2rem);
+    line-height: 1.25;
+    color: var(--texto);
 }
 
-.app__titulo strong {
+.app-destaque__titulo span {
+    display: block;
     color: var(--rosa-escuro);
+    font-size: 1.2em;
 }
 
-.app__sub {
-    font-size: 0.85rem;
-    color: var(--texto-suave);
-    margin: 0.2rem 0 1rem;
+.app-destaque__lista {
+    list-style: none;
+    margin: 0 auto 1.5rem;
+    padding: 0;
+    max-width: 36rem;
+    display: grid;
+    gap: 0.6rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+}
+
+.app-destaque__lista li {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.65rem 0.9rem;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: var(--sombra-leve);
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-align: left;
+}
+
+/* Ícone de "check" desenhado só com CSS */
+.app-destaque__lista li::before {
+    content: "";
+    flex-shrink: 0;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 14px no-repeat,
+        linear-gradient(135deg, var(--rosa), var(--magenta));
+}
+
+/* Vídeo vertical, com cara de tela de celular */
+.app-destaque__video {
+    width: min(100%, 300px);
+    margin: 0 auto 1.5rem;
+    padding: 8px;
+    background: #1b1b1f;
+    border-radius: 32px;
+    box-shadow: var(--sombra);
+}
+
+.app-destaque__video video {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 75vh;
+    border-radius: 24px;
+    background: #000;
+}
+
+.app-destaque__chamada {
+    margin-bottom: 0.75rem;
+    font-weight: 700;
+    color: var(--rosa-escuro);
 }
 
 /* Selos oficiais das lojas */
