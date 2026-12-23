@@ -307,6 +307,30 @@ main {
     color: var(--rosa-escuro);
 }
 
+/* "Baixe agora" em destaque, acima dos selos das lojas */
+.app-destaque__chamada--baixar {
+    margin-bottom: 1rem;
+    font-family: var(--fonte-titulo);
+    font-size: clamp(1.4rem, 1.1rem + 1.4vw, 2rem);
+    line-height: 1.2;
+    background: linear-gradient(135deg, var(--rosa), var(--magenta), #8a4fbf);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/* setinha apontando para os selos */
+.app-destaque__chamada--baixar::after {
+    content: "";
+    display: block;
+    width: 14px;
+    height: 14px;
+    margin: 0.5rem auto 0;
+    border-right: 3px solid var(--magenta);
+    border-bottom: 3px solid var(--magenta);
+    transform: rotate(45deg);
+}
+
 /* Selos oficiais das lojas */
 .lojas {
     display: flex;
