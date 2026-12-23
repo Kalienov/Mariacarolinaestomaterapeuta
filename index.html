@@ -1,74 +1,143 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="uft-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Castoro+Titling&display=swap" rel="stylesheet">
-    <title>Maria Carolina Estomaterapeuta</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conheça os atendimentos de Maria Carolina, estomaterapeuta em Franca-SP, e agende uma consulta.">
+  <meta name="theme-color" content="#fff9f7">
+  <title>Maria Carolina | Estomaterapeuta</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <main>
-            <img id="logo-menu" src="./Imagens/Logo/WhatsApp Image 2021-04-25 at 18.20.53.jpg">
-            <p id="coren">Coren-SP 283678</p>
-            <p id="ninafootcare">Criadora do App Nina foot care - disponível para Android e iOS</p>
-            <div class="container" style="--m: 8; --tan: 0.41">
-                <a href='#'>
-                <img id="foto" src="./Imagens/Fotos/3ª.png" alt="foto"/>
-                  </a>
-                </a>
-                <a id="texto" style="--i: 4">
-                    <p>INCONTINÊNCIA <br> URINÁRIA <br>
-                    <img id="foto-serviço" src="./Imagens/Serviços/Incontinencia urinaria.png" alt="incontinencia">
-                    </p>
-                </a>
-                <a id="texto" style="--i: 3">
-                    <p>COLOSTOMIAS <br>
-                        <img id="foto-serviço" src="./Imagens/Serviços/Colostomia.png" alt="colostomia">
-                    </p>
-                </a>
-                <a id="texto" style="--i: 2">
-                    <p>TRATAMENTO DE FERIDAS COMPLEXAS <br>
-                        <img id="foto-serviço" src="./Imagens/Serviços/ferida.png" alt="ferida">
-                    </p>
-                </a>
-                <a id="texto" style="--i: 1">
-                    <p>LASERTERAPIA <br>
-                        <img id="foto-serviço" src="./Imagens/Serviços/Laser.png" alt="laserterapia">
-                    </p>
-                </a>
-                <a id="texto" style="--i: 0">
-                    <p>OZONIOTERAPIA <br>
-                        <img id="foto-serviço" src="./Imagens/Serviços/ozônio.png" alt="ozônio">
-                    </p>
-                </a>
-            </div>
-            <div id="coluna">
-            <span id="botao1">
-              <a id="whats-link" href="https://wa.me/5517997177395/?text=Olá,%20tenho%20interesse%20em%20agendar%20uma%20consulta">
-                <img id="whats-logo" src="./Imagens/Logo/whatsapp.svg" alt="whats-logo">
-                <p>Agende uma consulta</p> 
-              </a>
-              <p id="tel">(17) 99717-7395 Franca-SP</p>
-            </span>
-            <span id="botao2">
-                <a id="insta" href="https://www.instagram.com/mariacarolinaestomaterapeuta/" >
-                    <img id="insta-logo" src="./Imagens/Logo/instagram-seeklogo.com.svg" alt="insta-logo">
-                    <p id="insta-texto">Me siga no Instagram</p>
-                </a>
-            </span>
-            </div>
-            <div>
-                <p id="clientes">Depoimentos
-                <br>
-                <img id="img-cliente" src="./Imagens/Clientes/Carine.png" alt="cliente">
-                <img id="img-cliente1" src="./Imagens/Clientes/Carol.png" alt="cliente1">
-                <img id="img-cliente2" src="./Imagens/Clientes/Viviane.png" alt="cliente2">
-                </p>
-            </div>
-    </main>
-    <footer>
-        <p>Desenvolvido por André Luís (2023)</p>
-    </footer>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <img
+      class="brand"
+      src="./Imagens/Logo/WhatsApp Image 2021-04-25 at 18.20.53.jpg"
+      alt="Maria Carolina Estomaterapeuta"
+      width="382"
+      height="88"
+    >
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="eyebrow">Estomaterapeuta · Coren-SP 283678</p>
+      <h1 id="hero-title">Cuidado especializado com acolhimento</h1>
+      <p class="hero-description">Atendimento em Franca-SP.</p>
+      <img
+        class="portrait"
+        src="./Imagens/Fotos/3ª.png"
+        alt="Maria Carolina, estomaterapeuta"
+        width="3390"
+        height="4738"
+        fetchpriority="high"
+      >
+      <p class="app-note">Criadora do App Nina foot care, disponível para Android e iOS.</p>
+    </section>
+
+    <section class="services" aria-labelledby="services-title">
+      <div class="section-heading">
+        <p class="eyebrow">Atendimento profissional</p>
+        <h2 id="services-title">Áreas de atendimento</h2>
+      </div>
+      <div class="services-grid">
+        <article class="service-card">
+          <img src="./Imagens/Serviços/Incontinencia urinaria.png" alt="" width="286" height="260" loading="lazy">
+          <h3>Incontinência urinária</h3>
+        </article>
+        <article class="service-card">
+          <img src="./Imagens/Serviços/Colostomia.png" alt="" width="296" height="297" loading="lazy">
+          <h3>Colostomias</h3>
+        </article>
+        <article class="service-card">
+          <img src="./Imagens/Serviços/ferida.png" alt="" width="358" height="355" loading="lazy">
+          <h3>Tratamento de feridas complexas</h3>
+        </article>
+        <article class="service-card">
+          <img src="./Imagens/Serviços/Laser.png" alt="" width="160" height="158" loading="lazy">
+          <h3>Laserterapia</h3>
+        </article>
+        <article class="service-card">
+          <img src="./Imagens/Serviços/ozônio.png" alt="" width="544" height="561" loading="lazy">
+          <h3>Ozonioterapia</h3>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" aria-labelledby="contact-title">
+      <div class="section-heading">
+        <p class="eyebrow">Entre em contato</p>
+        <h2 id="contact-title">Agende uma consulta</h2>
+      </div>
+      <div class="contact-actions">
+        <a
+          class="button button-whatsapp"
+          href="https://wa.me/5517997177395/?text=Ol%C3%A1%2C%20tenho%20interesse%20em%20agendar%20uma%20consulta"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="./Imagens/Logo/whatsapp.svg" alt="" width="24" height="24">
+          <span>Agende pelo WhatsApp</span>
+        </a>
+        <a
+          class="button button-instagram"
+          href="https://www.instagram.com/mariacarolinaestomaterapeuta/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="./Imagens/Logo/instagram-seeklogo.com.svg" alt="" width="24" height="24">
+          <span>Instagram</span>
+        </a>
+      </div>
+      <div class="app-download">
+        <p class="app-download-label">Baixe o aplicativo Nina Foot Care</p>
+        <div class="store-actions">
+          <a
+            class="button button-app-store"
+            href="https://apps.apple.com/br/app/nina-foot-care/id6757705256"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Baixar na App Store
+          </a>
+          <a
+            class="button button-google-play"
+            href="https://play.google.com/store/apps/details?id=com.meuapp2"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Baixar no Google Play
+          </a>
+        </div>
+      </div>
+      <p class="contact-details">
+        <a href="tel:+5517997177395">(17) 99717-7395</a>
+        <span>Franca-SP</span>
+      </p>
+    </section>
+
+    <section class="testimonials" aria-labelledby="testimonials-title">
+      <div class="section-heading">
+        <p class="eyebrow">Experiências de quem atende</p>
+        <h2 id="testimonials-title">Depoimentos</h2>
+      </div>
+      <div class="testimonial-grid">
+        <figure class="testimonial-card">
+          <img src="./Imagens/Clientes/Carine.png" alt="Imagem do depoimento de Carine" width="934" height="439" loading="lazy">
+        </figure>
+        <figure class="testimonial-card">
+          <img src="./Imagens/Clientes/Carol.png" alt="Imagem do depoimento de Carol" width="622" height="246" loading="lazy">
+        </figure>
+        <figure class="testimonial-card">
+          <img src="./Imagens/Clientes/Viviane.png" alt="Imagem do depoimento de Viviane" width="916" height="220" loading="lazy">
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Desenvolvido por André Luís (2023)</p>
+  </footer>
 </body>
 </html>
