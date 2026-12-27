@@ -11,7 +11,7 @@ from string import Template
 from urllib.parse import quote
 
 PASTA = Path(__file__).resolve().parent
-VERSAO_CSS = "9"   # aumente sempre que mudar o styles.css
+VERSAO_CSS = "10"   # aumente sempre que mudar o styles.css
 
 APPSTORE_BR = "https://apps.apple.com/br/app/nina-foot-care/id6757705256"
 APPSTORE_INTL = "https://apps.apple.com/app/id6757705256"   # abre a loja do país de quem acessa
@@ -334,7 +334,7 @@ $itens
                 <a class="btn btn--insta"
                    href="https://www.instagram.com/mariacarolinaestomaterapeuta/"
                    target="_blank" rel="noopener noreferrer">
-                    <img src="./Midia/Logos/instagram-seeklogo.com.svg" alt="" width="26" height="26">
+                    <img src="./Midia/Logos/instagram-seeklogo.com.svg" alt="" width="34" height="34">
                     <span>$insta</span>
                 </a>
                 <a class="btn btn--email btn--grande" href="mailto:$email">

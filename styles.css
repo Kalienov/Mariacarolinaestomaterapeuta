@@ -316,6 +316,7 @@ main {
 /* Botões empilhados e centralizados (WhatsApp em cima, Instagram embaixo) */
 .botoes--coluna {
     grid-template-columns: 1fr;
+    grid-auto-rows: 1fr;          /* os três botões sempre com a mesma altura */
     width: min(100%, 440px);
     margin-inline: auto;
 }
@@ -330,6 +331,28 @@ main {
 .btn--grande img {
     width: 34px;
     height: 34px;
+}
+
+/* Botões de contato padronizados: mesma altura, ícones do mesmo
+   tamanho e alinhados na mesma coluna à esquerda */
+.botoes--coluna .btn {
+    justify-content: flex-start;
+    min-height: 76px;
+    padding: 0.85rem 1.5rem;
+    gap: 1rem;
+}
+
+.botoes--coluna .btn img,
+.botoes--coluna .btn__icone-email {
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+}
+
+/* Texto de uma linha só (Instagram) no mesmo tamanho dos títulos dos outros */
+.botoes--coluna .btn > span:not(.btn__texto-duplo) {
+    font-size: clamp(1.05rem, 1rem + 0.4vw, 1.25rem);
+    line-height: 1.2;
 }
 
 /* Botão de e-mail */
