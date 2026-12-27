@@ -303,7 +303,7 @@ $itens
                         <img src="./Midia/QRCodes/$qr_apple" width="132" height="132" alt="$qr_apple_alt">
                     </a>
                     <a class="loja" href="$appstore" target="_blank" rel="noopener noreferrer">
-                        <img class="loja__selo loja__selo--apple" src="./Midia/Logos/$selo_apple" alt="$selo_apple_alt">
+                        <img class="loja__selo loja__selo--apple" src="./Midia/Logos/$selo_apple?v=2" alt="$selo_apple_alt">
                     </a>
                 </div>
                 <div class="loja-coluna">
@@ -311,7 +311,7 @@ $itens
                         <img src="./Midia/QRCodes/$qr_google" width="132" height="132" alt="$qr_google_alt">
                     </a>
                     <a class="loja" href="$playstore" target="_blank" rel="noopener noreferrer">
-                        <img class="loja__selo loja__selo--google" src="./Midia/Logos/$selo_google" alt="$selo_google_alt">
+                        <img class="loja__selo loja__selo--google" src="./Midia/Logos/$selo_google?v=2" alt="$selo_google_alt">
                     </a>
                 </div>
             </div>
