@@ -82,6 +82,113 @@ h1, h2, h3, p {
     border: 0;
 }
 
+/* ---------- Menu de idiomas (canto superior direito) ---------- */
+.idiomas {
+    position: relative;
+    z-index: 10;
+    width: min(100% - 2rem, 980px);
+    margin: 0.75rem auto 0;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.idiomas__menu {
+    position: relative;
+}
+
+.idiomas__atual {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.45rem 0.75rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid var(--borda-card);
+    box-shadow: var(--sombra-leve);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    cursor: pointer;
+    list-style: none;             /* tira o triângulo padrão */
+    user-select: none;
+    transition: background 0.15s ease;
+}
+
+.idiomas__atual::-webkit-details-marker {
+    display: none;
+}
+
+.idiomas__atual:hover {
+    background: #fff;
+}
+
+.idiomas__atual:focus-visible {
+    outline: 3px solid var(--rosa-escuro);
+    outline-offset: 2px;
+}
+
+.idiomas img {
+    width: 24px;
+    height: auto;
+    border-radius: 3px;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12);
+}
+
+.idiomas__seta {
+    width: 11px;
+    height: 8px;
+    color: var(--texto-suave);
+    transition: transform 0.2s ease;
+}
+
+.idiomas__menu[open] .idiomas__seta {
+    transform: rotate(180deg);
+}
+
+.idiomas__lista {
+    position: absolute;
+    top: calc(100% + 0.4rem);
+    right: 0;
+    min-width: 210px;
+    margin: 0;
+    padding: 0.4rem;
+    list-style: none;
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: var(--sombra);
+}
+
+.idiomas__lista a {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.55rem 0.7rem;
+    border-radius: 10px;
+    color: var(--texto);
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.idiomas__lista a:hover,
+.idiomas__lista a:focus-visible {
+    background: #fde7ee;
+    outline: none;
+}
+
+.idiomas__sigla {
+    min-width: 3.6em;
+    white-space: nowrap;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+.idiomas__nome {
+    margin-left: auto;
+    padding-left: 0.5rem;
+    color: var(--texto-suave);
+    font-size: 0.82rem;
+}
+
 /* ---------- Estrutura ---------- */
 main {
     width: min(100% - 2rem, 980px);
@@ -223,6 +330,22 @@ main {
 .btn--grande img {
     width: 34px;
     height: 34px;
+}
+
+/* Botão de e-mail */
+.btn--email {
+    background: linear-gradient(135deg, #8a4fbf, #5e3b6e);
+}
+
+.btn__icone-email {
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+    color: #000;
+}
+
+.btn__email {
+    overflow-wrap: break-word;   /* em telas muito estreitas, quebra depois do "@" */
 }
 
 .btn__texto-duplo {

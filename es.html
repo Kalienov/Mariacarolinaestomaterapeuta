@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Segurança: só permite carregar arquivos do próprio site e as fontes do Google.
+         Nenhum script é permitido, o que bloqueia a maior parte dos ataques de injeção (XSS). -->
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'self'; img-src 'self' data:; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
+    <title>Maria Carolina | Estomaterapeuta en Franca, SP – Brasil</title>
+    <meta name="description" content="Maria Carolina, estomaterapeuta en Franca, SP, Brasil (Coren-SP 283678), creadora de la aplicación gratuita Nina Foot Care: pie diabético, colostomías, tratamiento de heridas complejas, laserterapia y ozonoterapia.">
+    <meta name="theme-color" content="#e1306c">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Castoro+Titling&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=9">
+</head>
+<body>
+    <!-- Menu de idiomas (canto superior direito) -->
+    <nav class="idiomas" aria-label="Seleccionar idioma">
+        <details class="idiomas__menu">
+            <summary class="idiomas__atual" aria-label="Idioma actual: español. Haz clic para cambiar el idioma">
+                <span>ES</span>
+                <img src="./Midia/Bandeiras/es.svg" alt="" width="30" height="21">
+                <svg class="idiomas__seta" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <ul class="idiomas__lista">
+                <li><a href="index.html" hreflang="pt-BR" lang="pt-BR"><span class="idiomas__sigla">PT-BR</span><img src="./Midia/Bandeiras/br.svg" alt="" width="30" height="21"><span class="idiomas__nome">Português</span></a></li>
+                <li><a href="en.html" hreflang="en-US" lang="en-US"><span class="idiomas__sigla">US</span><img src="./Midia/Bandeiras/us.svg" alt="" width="30" height="21"><span class="idiomas__nome">English</span></a></li>
+                <li><a href="fr.html" hreflang="fr" lang="fr"><span class="idiomas__sigla">FR</span><img src="./Midia/Bandeiras/fr.svg" alt="" width="30" height="21"><span class="idiomas__nome">Français</span></a></li>
+                <li><a href="de.html" hreflang="de" lang="de"><span class="idiomas__sigla">DE</span><img src="./Midia/Bandeiras/de.svg" alt="" width="30" height="21"><span class="idiomas__nome">Deutsch</span></a></li>
+            </ul>
+        </details>
+    </nav>
+
+    <main>
+        <!-- Apresentação -->
+        <header class="hero">
+            <h1 class="sr-only">Maria Carolina – Estomaterapeuta</h1>
+            <div class="hero__marca">
+                <img class="hero__logo" src="./Midia/Logos/logo-maria-carolina.svg" alt="Maria Carolina – Estomaterapeuta" width="696" height="194">
+            </div>
+            <p class="hero__coren">Coren-SP 283678</p>
+            <img class="hero__foto" src="./Midia/Fotos/3.png" alt="Foto de Maria Carolina">
+        </header>
+
+        <!-- Aplicativo Nina Foot Care (destaque) -->
+        <section class="card app-destaque" aria-labelledby="titulo-app">
+            <h2 id="titulo-app" class="app-destaque__titulo">
+                <span class="app-destaque__criadora">Creadora de la aplicación</span>
+                <img class="app-destaque__logo" src="./Midia/Logos/logo-nina-foot-care.png"
+                     width="640" height="620" alt="Nina Foot Care">
+            </h2>
+            <ul class="app-destaque__lista">
+                <li>Evaluación del pie diabético</li>
+                <li>100 % gratuita</li>
+                <li>Funciona sin conexión</li>
+                <li>Interfaz intuitiva con guías y vídeos</li>
+                <li>Permite exportar informes</li>
+                <li>Calculadoras ITB/SINBAD/WIfI/IDSA</li>
+                <li>Actualizada según las guías del IWGDF</li>
+                <li>Disponible para Android e iOS en cinco idiomas</li>
+            </ul>
+
+            <!-- Vídeo demonstrativo (formato vertical de celular) -->
+            <p class="app-destaque__chamada">Vídeo de demostración</p>
+            <div class="app-destaque__video">
+                <video controls playsinline preload="metadata" aria-label="Vídeo de demostración de la aplicación Nina Foot Care">
+                    <source src="./Midia/Videos/VideodemonstrativoPT.mp4#t=0.1" type="video/mp4">
+                    Tu navegador no puede reproducir vídeos.
+                    <a href="./Midia/Videos/VideodemonstrativoPT.mp4">Haz clic aquí para verlo.</a>
+                </video>
+            </div>
+
+            <p class="app-destaque__chamada app-destaque__chamada--baixar">Descárgala ahora</p>
+            <div class="lojas">
+                <div class="loja-coluna">
+                    <a class="qr" href="https://apps.apple.com/app/id6757705256" target="_blank" rel="noopener noreferrer">
+                        <img src="./Midia/QRCodes/qr-appstore-intl.svg" width="132" height="132" alt="Código QR para descargar Nina Foot Care en la App Store">
+                    </a>
+                    <a class="loja" href="https://apps.apple.com/app/id6757705256" target="_blank" rel="noopener noreferrer">
+                        <img class="loja__selo loja__selo--apple" src="./Midia/Logos/Appstore.png" alt="Descargar Nina Foot Care en la App Store">
+                    </a>
+                </div>
+                <div class="loja-coluna">
+                    <a class="qr" href="https://play.google.com/store/apps/details?id=com.meuapp2&hl=es" target="_blank" rel="noopener noreferrer">
+                        <img src="./Midia/QRCodes/qr-playstore-es.svg" width="132" height="132" alt="Código QR para descargar Nina Foot Care en Google Play">
+                    </a>
+                    <a class="loja" href="https://play.google.com/store/apps/details?id=com.meuapp2&hl=es" target="_blank" rel="noopener noreferrer">
+                        <img class="loja__selo loja__selo--google" src="./Midia/Logos/Playstore.png" alt="Disponible en Google Play: Nina Foot Care">
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato -->
+        <section class="card contato" aria-labelledby="titulo-contato">
+            <h2 id="titulo-contato" class="titulo-secao">Contacto</h2>
+            <div class="botoes botoes--coluna">
+                <a class="btn btn--whats btn--grande"
+                   href="https://wa.me/5517997177395?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20consulta"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="Agenda tu cita por WhatsApp: +55 (17) 99717-7395, Franca, SP, Brasil">
+                    <img src="./Midia/Logos/whatsapp.svg" alt="" width="34" height="34">
+                    <span class="btn__texto-duplo">
+                        <strong>Agenda tu cita</strong>
+                        <small>+55 (17) 99717-7395 · Franca, SP – Brasil</small>
+                    </span>
+                </a>
+                <a class="btn btn--insta"
+                   href="https://www.instagram.com/mariacarolinaestomaterapeuta/"
+                   target="_blank" rel="noopener noreferrer">
+                    <img src="./Midia/Logos/instagram-seeklogo.com.svg" alt="" width="26" height="26">
+                    <span>Sígueme en Instagram</span>
+                </a>
+                <a class="btn btn--email btn--grande" href="mailto:ninafootcare@carolestoma.com.br">
+                    <svg class="btn__icone-email" viewBox="0 0 24 24" aria-hidden="true">
+                        <rect x="2.5" y="5" width="19" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/>
+                        <path d="m3.5 6.5 8.5 6.5 8.5-6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span class="btn__texto-duplo">
+                        <strong>Enviar un correo a</strong>
+                        <small class="btn__email">ninafootcare@<wbr>carolestoma.com.br</small>
+                    </span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Especialidades -->
+        <section class="servicos" aria-labelledby="titulo-servicos">
+            <h2 id="titulo-servicos" class="titulo-secao">Especialidades</h2>
+            <ul class="servicos__grade">
+                <li class="servico">
+                    <img src="./Midia/Servicos/pediabetico.jpg" alt="">
+                    <h3>Pie diabético</h3>
+                </li>
+                <li class="servico">
+                    <img src="./Midia/Servicos/Colostomia.png" alt="">
+                    <h3>Colostomías</h3>
+                </li>
+                <li class="servico">
+                    <img src="./Midia/Servicos/ferida.png" alt="">
+                    <h3>Tratamiento de heridas complejas</h3>
+                </li>
+                <li class="servico">
+                    <img src="./Midia/Servicos/Laser.png" alt="">
+                    <h3>Laserterapia</h3>
+                </li>
+                <li class="servico">
+                    <img src="./Midia/Servicos/ozonio.png" alt="">
+                    <h3>Ozonoterapia</h3>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Depoimentos -->
+        <section class="depoimentos" aria-labelledby="titulo-depoimentos">
+            <h2 id="titulo-depoimentos" class="titulo-secao">Testimonios</h2>
+            <div class="depoimentos__grade">
+                <img src="./Midia/Clientes/Carine.png" alt="Testimonio de la clienta Carine" loading="lazy">
+                <img src="./Midia/Clientes/Carol.png" alt="Testimonio de la clienta Carol" loading="lazy">
+                <img src="./Midia/Clientes/Viviane.png" alt="Testimonio de la clienta Viviane" loading="lazy">
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>Desarrollado por André Luís (2023)</p>
+    </footer>
+</body>
+</html>

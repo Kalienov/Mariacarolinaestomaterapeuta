@@ -17,15 +17,32 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Castoro+Titling&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=8">
+    <link rel="stylesheet" href="styles.css?v=9">
 </head>
 <body>
+    <!-- Menu de idiomas (canto superior direito) -->
+    <nav class="idiomas" aria-label="Selecionar idioma">
+        <details class="idiomas__menu">
+            <summary class="idiomas__atual" aria-label="Idioma atual: Português (Brasil). Clique para trocar o idioma">
+                <span>PT-BR</span>
+                <img src="./Midia/Bandeiras/br.svg" alt="" width="30" height="21">
+                <svg class="idiomas__seta" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <ul class="idiomas__lista">
+                <li><a href="en.html" hreflang="en-US" lang="en-US"><span class="idiomas__sigla">US</span><img src="./Midia/Bandeiras/us.svg" alt="" width="30" height="21"><span class="idiomas__nome">English</span></a></li>
+                <li><a href="es.html" hreflang="es" lang="es"><span class="idiomas__sigla">ES</span><img src="./Midia/Bandeiras/es.svg" alt="" width="30" height="21"><span class="idiomas__nome">Español</span></a></li>
+                <li><a href="fr.html" hreflang="fr" lang="fr"><span class="idiomas__sigla">FR</span><img src="./Midia/Bandeiras/fr.svg" alt="" width="30" height="21"><span class="idiomas__nome">Français</span></a></li>
+                <li><a href="de.html" hreflang="de" lang="de"><span class="idiomas__sigla">DE</span><img src="./Midia/Bandeiras/de.svg" alt="" width="30" height="21"><span class="idiomas__nome">Deutsch</span></a></li>
+            </ul>
+        </details>
+    </nav>
+
     <main>
         <!-- Apresentação -->
         <header class="hero">
             <h1 class="sr-only">Maria Carolina – Estomaterapeuta</h1>
             <div class="hero__marca">
-                <img class="hero__logo" src="./Midia/Logos/logo-maria-carolina.svg" alt="Maria Carolina – Estomaterapeuta" width="560" height="156">
+                <img class="hero__logo" src="./Midia/Logos/logo-maria-carolina.svg" alt="Maria Carolina – Estomaterapeuta" width="696" height="194">
             </div>
             <p class="hero__coren">Coren-SP 283678</p>
             <img class="hero__foto" src="./Midia/Fotos/3.png" alt="Foto de Maria Carolina">
@@ -62,40 +79,27 @@
             <p class="app-destaque__chamada app-destaque__chamada--baixar">Baixe agora</p>
             <div class="lojas">
                 <div class="loja-coluna">
-                    <a class="qr"
-                       href="https://apps.apple.com/br/app/nina-foot-care/id6757705256"
-                       target="_blank" rel="noopener noreferrer">
-                        <img src="./Midia/QRCodes/qr-appstore.svg" width="132" height="132"
-                             alt="QR code para baixar o Nina Foot Care na App Store">
+                    <a class="qr" href="https://apps.apple.com/br/app/nina-foot-care/id6757705256" target="_blank" rel="noopener noreferrer">
+                        <img src="./Midia/QRCodes/qr-appstore.svg" width="132" height="132" alt="QR code para baixar o Nina Foot Care na App Store">
                     </a>
-                    <a class="loja"
-                       href="https://apps.apple.com/br/app/nina-foot-care/id6757705256"
-                       target="_blank" rel="noopener noreferrer">
-                        <img class="loja__selo loja__selo--apple"
-                             src="./Midia/Logos/Appstore.png"
-                             alt="Baixar o Nina Foot Care na App Store">
+                    <a class="loja" href="https://apps.apple.com/br/app/nina-foot-care/id6757705256" target="_blank" rel="noopener noreferrer">
+                        <img class="loja__selo loja__selo--apple" src="./Midia/Logos/Appstore.png" alt="Baixar o Nina Foot Care na App Store">
                     </a>
                 </div>
                 <div class="loja-coluna">
-                    <a class="qr"
-                       href="https://play.google.com/store/apps/details?id=com.meuapp2"
-                       target="_blank" rel="noopener noreferrer">
-                        <img src="./Midia/QRCodes/qr-playstore.svg" width="132" height="132"
-                             alt="QR code para baixar o Nina Foot Care no Google Play">
+                    <a class="qr" href="https://play.google.com/store/apps/details?id=com.meuapp2" target="_blank" rel="noopener noreferrer">
+                        <img src="./Midia/QRCodes/qr-playstore.svg" width="132" height="132" alt="QR code para baixar o Nina Foot Care no Google Play">
                     </a>
-                    <a class="loja"
-                       href="https://play.google.com/store/apps/details?id=com.meuapp2"
-                       target="_blank" rel="noopener noreferrer">
-                        <img class="loja__selo loja__selo--google"
-                             src="./Midia/Logos/Playstore.png"
-                             alt="Baixar o Nina Foot Care no Google Play">
+                    <a class="loja" href="https://play.google.com/store/apps/details?id=com.meuapp2" target="_blank" rel="noopener noreferrer">
+                        <img class="loja__selo loja__selo--google" src="./Midia/Logos/Playstore.png" alt="Baixar o Nina Foot Care no Google Play">
                     </a>
                 </div>
             </div>
         </section>
 
         <!-- Contato -->
-        <section class="card contato" aria-label="Contato">
+        <section class="card contato" aria-labelledby="titulo-contato">
+            <h2 id="titulo-contato" class="titulo-secao">Contato</h2>
             <div class="botoes botoes--coluna">
                 <a class="btn btn--whats btn--grande"
                    href="https://wa.me/5517997177395?text=Ol%C3%A1%2C%20tenho%20interesse%20em%20agendar%20uma%20consulta"
@@ -112,6 +116,16 @@
                    target="_blank" rel="noopener noreferrer">
                     <img src="./Midia/Logos/instagram-seeklogo.com.svg" alt="" width="26" height="26">
                     <span>Me siga no Instagram</span>
+                </a>
+                <a class="btn btn--email btn--grande" href="mailto:ninafootcare@carolestoma.com.br">
+                    <svg class="btn__icone-email" viewBox="0 0 24 24" aria-hidden="true">
+                        <rect x="2.5" y="5" width="19" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/>
+                        <path d="m3.5 6.5 8.5 6.5 8.5-6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span class="btn__texto-duplo">
+                        <strong>Enviar e-mail para</strong>
+                        <small class="btn__email">ninafootcare@<wbr>carolestoma.com.br</small>
+                    </span>
                 </a>
             </div>
         </section>
